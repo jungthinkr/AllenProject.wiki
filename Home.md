@@ -17,5 +17,6 @@ Instructions:
 XML is the main markup language for android. Fortunately, android studio has a pretty good GUI to build your components. You should see a "Hello world" this XML is inflated into the MainActivity.
 8. We will need to create some of our own UI components. We will need two EditTexts and one TextView. Find those components and use the interface build to drag those components onto the screen. You will need to add ids to these components. You can do it in the interface builder in the right window.
 9. In the activity in the onCreate method we want to get a hold of these components. We will use the findViewById method. I.E. EditText editText = (EditText) findViewById(R.id.myEditText);
-
-//TBC
+10. In the XML file you can switch between design and text. One rule is that the UI component always needs a layoutwidth and layoutheight. Here you can just use match parent. Look for the inputtype property in either text or design and select "numberDecimal" for the edittexts and textview.
+11. Oops forgot that we need to add a button to calculate go ahead and add that.
+12. See if you can figure out the rest and let me know!
